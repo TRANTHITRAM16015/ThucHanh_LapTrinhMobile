@@ -27,8 +27,7 @@ class ProfileScreen extends StatelessWidget {
   final String fullName = 'Trần Thị Trâm';
   final String studentRole = 'Sinh viên Công nghệ Thông tin - DThU';
   final String emailAddress = 'tram.tran@student.dthu.edu.vn';
-  final String avatarUrl =
-      'https://avatars.githubusercontent.com/u/9919?s=280&v=4';
+  final String avatarPath = 'assets/images.jpeg';
 
   @override
   Widget build(BuildContext context) {
@@ -52,7 +51,7 @@ class ProfileScreen extends StatelessWidget {
               borderRadius: BorderRadius.circular(24.0),
               boxShadow: [
                 BoxShadow(
-                  color: Colors.black.withOpacity(0.1),
+                  color: Colors.black.withValues(alpha: 0.1),
                   blurRadius: 20,
                   spreadRadius: 2,
                   offset: const Offset(0, 8),
@@ -76,8 +75,8 @@ class ProfileScreen extends StatelessWidget {
                       ),
                     ),
                     child: ClipOval(
-                      child: Image.network(
-                        avatarUrl,
+                      child: Image.asset(
+                        avatarPath,
                         width: 110,
                         height: 110,
                         fit: BoxFit.cover,
@@ -139,4 +138,3 @@ class ProfileScreen extends StatelessWidget {
     );
   }
 }
-
