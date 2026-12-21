@@ -37,14 +37,15 @@ dependencies:
   intl: ^0.20.3
   provider: ^6.1.6
   scoped_model: ^2.0.0
-  sqflite: ^2.4.4+2
+  sqflite: ^2.4.8
   path: ^1.9.1
-  uuid: ^4.6.0
+  uuid: ^4.7.0
   firebase_database: ^13.0.1
   firebase_core: ^5.1.0
   firebase_auth: ^7.0.1
   http: ^1.7.0
   shared_preferences: ^2.5.6
+  path_provider: ^2.1.7
 
 dev_dependencies:
   flutter_test:
